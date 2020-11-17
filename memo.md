@@ -1,4 +1,4 @@
-```
+```python
 train_size = 1024
 test_size = 128
 trainData, trainLabel = lc.dset("mnist_train", train_size)
